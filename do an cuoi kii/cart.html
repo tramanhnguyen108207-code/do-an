@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cart | Comic Verse</title>
+<link rel="stylesheet" href="cart.css">
+<script src="cart.js" defer></script>
+</head>
+<body class="gh-tr">
+<div class="gh-nen"></div>
+<div class="gh-khung">
+<div class="gh-khung-dau">
+<div class="t2" id="cart-title">Cart</div>
+<a class="gh-dong" href="catalog.html">
+<svg viewBox="0 0 24 24">
+<path d="M5 5l14 14M19 5L5 19"></path>
+</svg>
+</a>
+</div>
+<div class="gh-rong">
+<svg class="gh-rong-ic" viewBox="0 0 32 32">
+<path d="M3 5h4l3.2 15.1a3 3 0 0 0 2.9 2.4h11.3a3 3 0 0 0 2.9-2.2L30 11H9"></path>
+<circle cx="13" cy="27" r="1.7"></circle>
+<circle cx="24" cy="27" r="1.7"></circle>
+</svg>
+<div class="t3">Your cart is empty</div>
+<p>Add items to get started</p>
+</div>
+<div class="gh-ds" hidden></div>
+<div class="gh-ok" hidden></div>
+<div class="gh-tom">
+<div class="gh-tam">
+<strong>Subtotal:</strong>
+<span>0đ</span>
+</div>
+<button class="gh-tt" type="button" disabled>Checkout</button>
+<p class="gh-tt-goi">Add an item to your cart to checkout</p>
+<p class="gh-tr-tt" data-cart-status></p>
+</div>
+</div>
+</body>
+</html>
